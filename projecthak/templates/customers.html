@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<h1 class="fw-bold mb-4">Customers</h1>
+
+<div class="row">
+
+    <div class="col-md-4">
+
+        <div class="card p-4 text-center">
+
+           {% load static %}
+
+<div class="text-center">
+
+    <img src="{% static 'images/ahnha.jpg' %}"
+         class="rounded-circle mb-3"
+         width="150"
+         height="150"
+         style="object-fit:cover;">
+
+</div>
+
+
+            <h4>Ah Nha</h4>
+
+            <p class="text-muted">
+                nhabek@gmail.com
+            </p>
+
+            {% load static %}
+
+<div class="text-center">
+
+    <img src="{% static 'images/mean.jpg' %}"
+         class="rounded-circle mb-3"
+         width="150"
+         height="150"
+         style="object-fit:cover;">
+
+</div>
+
+
+            <h4>Ah Mean</h4>
+
+            <p class="text-muted">
+                ahmeanjoljitjakball@gmail.com
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

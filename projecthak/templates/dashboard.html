@@ -1,0 +1,140 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="hero mb-4">
+
+    <h1 class="fw-bold">
+        Welcome Admin
+    </h1>
+
+    <p class="mt-3">
+        Manage your products, customers,
+        reports and sales here.
+    </p>
+
+</div>
+
+<div class="row g-4">
+
+    <div class="col-md-3">
+
+        <div class="card p-4 text-center">
+
+            <i class="bi bi-cash-stack fs-1 text-success"></i>
+
+            <h2 class="mt-3">
+                $25,000
+            </h2>
+
+            <p>Total Revenue</p>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-3">
+
+        <div class="card p-4 text-center">
+
+            <i class="bi bi-box-seam fs-1 text-warning"></i>
+
+            <h2 class="mt-3">
+                3
+                
+
+            </h2>
+
+            <p>Products</p>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-3">
+
+        <div class="card p-4 text-center">
+
+            <i class="bi bi-people fs-1 text-primary"></i>
+
+            <h2 class="mt-3">
+                2
+            </h2>
+
+            <p>Customers</p>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-3">
+
+        <div class="card p-4 text-center">
+
+            <i class="bi bi-cart-check fs-1 text-danger"></i>
+
+            <h2 class="mt-3">
+                2
+
+            </h2>
+
+            <p>Orders</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="card p-4 mt-4">
+
+    <h3 class="mb-3">
+        Recent Orders
+    </h3>
+
+    <table class="table table-hover">
+
+        <thead class="table-dark">
+
+            <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Product</th>
+                <th>Status</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>#1</td>
+                <td>Ah Nha</td>
+                <td>Laptop</td>
+                <td>
+                    <span class="badge bg-success">
+                        Completed
+                    </span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>#2</td>
+                <td>Ah Mean</td>
+                <td>Keyboard</td>
+                <td>
+                    <span class="badge bg-warning">
+                        Pending
+                    </span>
+                </td>
+            </tr>
+
+            
+
+        </tbody>
+
+    </table>
+
+</div>
+
+{% endblock %}
